@@ -1,8 +1,10 @@
-## Hi, I'm Hailin Zheng 👋
+## Hi, Hailin desu~
 
-Security Researcher who's really interested in IoT security, AI Security and Supply Chain Security  
-Member of [@SecureNexusLab](https://github.com/SecureNexusLab), [@CTF-Wiki](https://ctf-wiki.org)  
-Currently interning at [Institute of Software, Chinese Academy of Sciences](https://isrc.iscas.ac.cn/)
+Senior student at Dongguan Middle School - Songshan Lake School (Group). 
+
+Currently interning at Institute of Software, Chinese Academy of Sciences.
+
+**Research Interest**: Security of AI, AI+Security, System Security.
 
 ### Contributions
 
@@ -17,7 +19,6 @@ Currently interning at [Institute of Software, Chinese Academy of Sciences](http
 |Project|What is this?|
 |---|---|
 |[ai-assisted-agents-tutorial](https://github.com/SecureNexusLab/ai-assisted-agents-tutorial) (28star★)|一套面向自学、培训引导与项目实践的智能体入门教程，核心目标不是让学习者先成为 AI 理论专家，而是通过实操推动理论、项目驱动学习、AI 辅助开发，在较短时间内建立智能体的完整认知，并能够独立完成简单智能体项目。|
-|[FirmXplore]([https://github.com/HokagoTeaT1me/DeepDuck](https://github.com/sysresear-lab/FirmXplore))|FirmXplore is an automated evidence-driven firmware security analysis agent.|
 
 
 > (Updating):Maybe one day I can tell you more about myself.
